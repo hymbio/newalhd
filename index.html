@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="A New Solutions cria sites, portfólios digitais, bots de vendas e servidores para Discord. Conheça os serviços e peça uma proposta para seu projeto.">
+<meta property="og:title" content="New Solutions • Sites e bots para Discord">
+<meta property="og:description" content="Conheça o nosso trabalho e conte o que você quer criar.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://newsolutions.site/assets/marca.webp">
+<meta property="og:locale" content="pt_BR">
+<title>New Solutions — Sites, bots e servidores Discord</title>
+<link rel="icon" href="assets/favicon.png">
+<link rel="preload" as="font" type="font/ttf" href="assets/DMSans_700Bold.ttf" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script defer src="js/config.js"></script>
+<script defer src="js/main.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="up" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+<symbol id="star" viewBox="0 0 24 24"><path d="M12 0Q13 11 24 12Q13 13 12 24Q11 13 0 12Q11 11 12 0" fill="currentColor" stroke="none"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M20 15a4 4 0 0 1-4 4H9l-6 3V7a4 4 0 0 1 4-4h9a4 4 0 0 1 4 4zM8 9h7m-7 5h4"/></symbol>
+</defs></svg>
+<a class="skip" href="#main">Pular para o conteúdo</a>
+<header><div class="wrap top">
+<a class="brand" href="#inicio" aria-label="New Solutions, início"><img src="assets/marca.webp" alt="New Solutions"></a>
+<nav id="nav" aria-label="Navegação principal"><a href="#servicos">Serviços</a><a href="#portfolio">Portfólio</a><a href="#sobre">Sobre nós</a><a href="#faq">Dúvidas</a><a href="#contato" class="smallOnly">Contato</a></nav>
+<a class="pill navcta" href="#contato">Iniciar projeto <svg><use href="#up"/></svg></a>
+<button id="menu" aria-controls="nav" aria-expanded="false" aria-label="Abrir menu"><span></span><span></span></button>
+</div></header>
+<main id="main">
+<section id="inicio"><div class="wrap hero">
+<div class="intro"><div class="label"><svg><use href="#star"/></svg> Estúdio de software</div>
+<h1 data-t="hero.titulo">Novas ideias.<br>Soluções reais.</h1>
+<p data-t="hero.texto">Criamos sites, bots de vendas e servidores no Discord para você apresentar sua marca, vender e cuidar da sua comunidade.</p>
+<div class="actions"><a class="pill" href="#contato"><span data-t="hero.botao">Iniciar um projeto</span><svg><use href="#up"/></svg></a>
+<button id="play" class="play"><i>▶</i> Ver vídeo <small>1 min</small></button></div></div>
+<div class="visual"><img src="assets/robo.webp" width="1024" height="1024" fetchpriority="high" alt="Mascote da New Solutions rodeado de ícones de programação, navegação e conversa"></div>
+</div></section>
+<div class="rail"><div class="wrap"><a href="#servicos">Sites</a><b>✦</b><a href="#servicos">Bots de vendas</a><b>✦</b><a href="#portfolio">Portfólios</a><b>✦</b><a href="#servicos">Discord</a><b>✦</b><a href="#servicos">Automação</a></div></div>
+<section id="servicos" class="wrap block">
+<div class="label">01 &nbsp; / &nbsp; Serviços</div>
+<div class="split"><h2>O que você<br>quer criar?</h2><p>Abra um serviço para ver o que ele pode incluir. O orçamento considera as funções que você escolher.</p></div>
+<div id="lista-servicos"></div>
+</section>
+<section id="portfolio" class="dark"><div class="wrap block">
+<div class="label">02 &nbsp; / &nbsp; Portfólio</div>
+<div class="split"><h2>Projetos conceito<span>.</span></h2><p>Exemplos ilustrativos para você explorar possibilidades de layout, automação e identidade visual.</p></div>
+<div id="filtros" role="group" aria-label="Filtrar os exemplos"></div><div id="projetos"></div>
+</div></section>
+<section id="sobre" class="wrap block">
+<div class="label">03 &nbsp; / &nbsp; Sobre nós</div>
+<div class="split"><h2 data-t="sobre.titulo"></h2><p data-t="sobre.texto"></p></div>
+<div class="about"><div class="photo"><img src="assets/logo.webp" loading="lazy" width="640" height="640" alt="Logo oficial New Solutions"></div><div id="diferenciais"><h3>Como trabalhamos</h3><ol id="passos"></ol></div></div>
+</section>
+<section id="faq" class="wrap block"><div class="label">04 &nbsp; / &nbsp; Dúvidas</div><div class="split"><h2>Perguntas<br>frequentes.</h2><div id="perguntas"></div></div></section>
+<section id="contato" class="dark"><div class="wrap block">
+<div class="label">05 &nbsp; / &nbsp; Contato</div>
+<h2>Vamos conversar?</h2>
+<div class="contact"><div><p>Prepare uma mensagem com os detalhes do projeto, copie e envie pelo canal que preferir.</p>
+<div id="canais"></div>
+<noscript><p>Entre em contato pelo <a href="https://discord.gg/newsolutions"><u>Discord</u></a> ou pelo <a href="https://instagram.com/newsolutions.ofc"><u>Instagram</u></a>.</p><style>#brief,#play{display:none}</style></noscript></div>
+<form id="brief"><label for="servico">Qual serviço você procura?</label><select id="servico"></select>
+<label for="ideia">O que você precisa?</label><textarea id="ideia" rows="3" maxlength="1500" placeholder="Ex. Quero um bot para vender assinaturas e liberar cargos no Discord."></textarea>
+<button class="pill" type="submit">Copiar mensagem <svg><use href="#chat"/></svg></button>
+<p id="status" role="status"></p><textarea id="manual" hidden readonly aria-label="Mensagem pronta para copiar"></textarea>
+</form></div></div></section>
+</main>
+<footer><div class="wrap"><a class="brand" href="#inicio" aria-label="New Solutions, voltar ao topo"><img src="assets/marca.webp" alt="New Solutions"></a><p>© <span id="ano"></span> New Solutions. Todos os direitos reservados.</p><a href="#inicio">Voltar ao topo ↑</a></div></footer>
+<dialog id="video" aria-label="Apresentação da New Solutions"><button class="close" aria-label="Fechar vídeo">×</button><video playsinline controls preload="none" aria-label="New Solutions em um minuto"><source src="assets/apresentacao.mp4" type="video/mp4"></video><details><summary>Transcrição do vídeo</summary><p>Tá procurando uma empresa de software pra tirar seu projeto do papel? Um site pra sua marca? Um bot de vendas pro Discord? Ou até mesmo um bot personalizado? Na New Solutions, a gente faz isso pra você. Criamos sites com a sua identidade, que ficam bonitos no computador e no celular. Quer vender pelo Discord? Seu bot pode cuidar do pedido, do pagamento e da entrega. E se você precisa de uma função específica, a gente cria um bot do seu jeito. Agora, imagina reunir todos os seus links num só lugar. Com um portfólio digital, você mostra seus trabalhos, suas redes e seu contato com um único link. Também criamos servidores no Discord, com canais, cargos, permissões e muito mais. Já sabe o que quer criar? Então não perde tempo! Acesse newsolutions.site, entre no nosso Discord e fale com a gente. New Solutions. Novas ideias. Soluções reais.</p></details></dialog>
+<dialog id="projeto" aria-labelledby="nome"><button class="close" aria-label="Fechar projeto">×</button><div class="label">Projeto conceito</div><h3 id="nome"></h3><p id="resumo"></p><a class="pill" href="#contato">Quero algo assim <svg><use href="#up"/></svg></a></dialog>
+</body></html>
